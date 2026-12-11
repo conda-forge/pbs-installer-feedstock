@@ -1,5 +1,5 @@
 {% set name = "pbs-installer" %}
-{% set version = "2026.12.1" %}
+{% set version = "2026.12.10" %}
 
 package:
   name: {{ name|lower }}
@@ -7,7 +7,7 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/pbs_installer-{{ version }}.tar.gz
-  sha256: 501faf7a4bfc7bdbe535fa8090e355eca8bc884cd457021b863645c62fa2dbd4
+  sha256: 2ef30f2d5419983c8efcc8fd2b1d43f271827014be7cee65b63c404032c390a3
 
 build:
   entry_points:
